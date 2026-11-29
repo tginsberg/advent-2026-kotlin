@@ -1,0 +1,14 @@
+## Advent of Code 2026 Solutions in Kotlin
+
+This repo contains my solutions to the  [Advent of Code 2026](http://adventofcode.com/2026) set of problems with
+the Kotlin programming language. Each solution is accompanied by blog post.
+
+** Note on AI Usage**
+I did not use AI of any kind while developing these solutions, or the blog posts associated with them. I treat Advent of Code as a learning exercise. To quote Eric Wastl, creator of Advent of Code, regarding AI: _"If you send a friend to the gym on your behalf, would you expect to get stronger?"_
+
+I've been doing this for a few years; here are my past efforts, also in Kotlin: [2017](https://github.com/tginsberg/advent-2017-kotlin/), [2018](https://github.com/tginsberg/advent-2018-kotlin/), [2019](https://github.com/tginsberg/advent-2019-kotlin/), [2020](https://github.com/tginsberg/advent-2020-kotlin/), [2021](https://github.com/tginsberg/advent-2021-kotlin/), [2022](https://github.com/tginsberg/advent-2022-kotlin/), [2023](https://github.com/tginsberg/advent-2023-kotlin/), [2024](https://github.com/tginsberg/advent-2024-kotlin/), and [2025](https://github.com/tginsberg/advent-2025-kotlin/)
+
+| Day | Title                 |                                  Blog Link                                   |                                                   Solution Code                                                    |                Puzzle Text                 |
+|-----|:----------------------|:----------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------------------------:|:------------------------------------------:|
+
+Copyright &copy; 2026 by Todd Ginsberg.
