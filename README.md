@@ -10,5 +10,6 @@ I've been doing this for a few years; here are my past efforts, also in Kotlin: 
 
 | Day | Title                 |                                  Blog Link                                   |                                                   Solution Code                                                    |                Puzzle Text                 |
 |-----|:----------------------|:----------------------------------------------------------------------------:|:------------------------------------------------------------------------------------------------------------------:|:------------------------------------------:|
+| 1   | Dusty Shed | [Blog/Commentary](https://todd.ginsberg.com/post/advent-of-code/2026/day1/)  | [Code](https://github.com/tginsberg/advent-2026-kotlin/blob/main/src/main/kotlin/com/ginsberg/advent2026/Day01.kt) | [AoC](http://adventofcode.com/2026/day/1)  |
 
 Copyright &copy; 2026 by Todd Ginsberg.
