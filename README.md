@@ -14,6 +14,6 @@ I've been doing this for a few years; here are my past efforts, also in Kotlin: 
 | 2   | Fulminating Farmland| [Blog/Commentary](https://todd.ginsberg.com/post/advent-of-code/2026/day2/)  | [Code](https://github.com/tginsberg/advent-2026-kotlin/blob/main/src/main/kotlin/com/ginsberg/advent2026/Day02.kt) | [AoC](http://adventofcode.com/2026/day/2)  |
 | 3   | Foggy Forest| [Blog/Commentary](https://todd.ginsberg.com/post/advent-of-code/2026/day3/)  | [Code](https://github.com/tginsberg/advent-2026-kotlin/blob/main/src/main/kotlin/com/ginsberg/advent2026/Day03.kt) | [AoC](http://adventofcode.com/2026/day/3)  |
 | 4   | Perilous Pier| [Blog/Commentary](https://todd.ginsberg.com/post/advent-of-code/2026/day4/)  | [Code](https://github.com/tginsberg/advent-2026-kotlin/blob/main/src/main/kotlin/com/ginsberg/advent2026/Day04.kt) | [AoC](http://adventofcode.com/2026/day/4)  |
-| 5   | Rhythmic Factory| [Blog/Commentary](https://todd.ginsberg.com/post/advent-of-code/2026/day5/)  | [Code](https://github.com/tginsberg/advent-2026-kotlin/blob/main/src/main/kotlin/com/ginsberg/advent2026/Day054.kt) | [AoC](http://adventofcode.com/2026/day/5)  |
+| 5   | Rhythmic Factory| [Blog/Commentary](https://todd.ginsberg.com/post/advent-of-code/2026/day5/)  | [Code](https://github.com/tginsberg/advent-2026-kotlin/blob/main/src/main/kotlin/com/ginsberg/advent2026/Day05.kt) | [AoC](http://adventofcode.com/2026/day/5)  |
 
 Copyright &copy; 2026 by Todd Ginsberg.
