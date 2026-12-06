@@ -15,5 +15,6 @@ I've been doing this for a few years; here are my past efforts, also in Kotlin: 
 | 3   | Foggy Forest| [Blog/Commentary](https://todd.ginsberg.com/post/advent-of-code/2026/day3/)  | [Code](https://github.com/tginsberg/advent-2026-kotlin/blob/main/src/main/kotlin/com/ginsberg/advent2026/Day03.kt) | [AoC](http://adventofcode.com/2026/day/3)  |
 | 4   | Perilous Pier| [Blog/Commentary](https://todd.ginsberg.com/post/advent-of-code/2026/day4/)  | [Code](https://github.com/tginsberg/advent-2026-kotlin/blob/main/src/main/kotlin/com/ginsberg/advent2026/Day04.kt) | [AoC](http://adventofcode.com/2026/day/4)  |
 | 5   | Rhythmic Factory| [Blog/Commentary](https://todd.ginsberg.com/post/advent-of-code/2026/day5/)  | [Code](https://github.com/tginsberg/advent-2026-kotlin/blob/main/src/main/kotlin/com/ginsberg/advent2026/Day05.kt) | [AoC](http://adventofcode.com/2026/day/5)  |
+| 6   | Obscured Airfield| [Blog/Commentary](https://todd.ginsberg.com/post/advent-of-code/2026/day6/)  | [Code](https://github.com/tginsberg/advent-2026-kotlin/blob/main/src/main/kotlin/com/ginsberg/advent2026/Day06.kt) | [AoC](http://adventofcode.com/2026/day/6)  |
 
 Copyright &copy; 2026 by Todd Ginsberg.
