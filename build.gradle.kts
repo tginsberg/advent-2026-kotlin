@@ -10,6 +10,7 @@ repositories {
 }
 
 dependencies {
+    implementation("tools.aqua:z3-turnkey:4.14.0")
     testImplementation(kotlin("test"))
     testImplementation("org.assertj:assertj-core:3.27.7") {
         because("I prefer these assertions over JUnit or Hamcrest matchers")
