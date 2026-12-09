@@ -17,5 +17,6 @@ I've been doing this for a few years; here are my past efforts, also in Kotlin: 
 | 5   | Rhythmic Factory| [Blog/Commentary](https://todd.ginsberg.com/post/advent-of-code/2026/day5/)  | [Code](https://github.com/tginsberg/advent-2026-kotlin/blob/main/src/main/kotlin/com/ginsberg/advent2026/Day05.kt) | [AoC](http://adventofcode.com/2026/day/5)  |
 | 6   | Obscured Airfield| [Blog/Commentary](https://todd.ginsberg.com/post/advent-of-code/2026/day6/)  | [Code](https://github.com/tginsberg/advent-2026-kotlin/blob/main/src/main/kotlin/com/ginsberg/advent2026/Day06.kt) | [AoC](http://adventofcode.com/2026/day/6)  |
 | 7   | Lava Flows | Blog/Commentary coming soon  | [Code](https://github.com/tginsberg/advent-2026-kotlin/blob/main/src/main/kotlin/com/ginsberg/advent2026/Day07.kt) | [AoC](http://adventofcode.com/2026/day/7)  |
+| 8   | Word Pass| [Blog/Commentary](https://todd.ginsberg.com/post/advent-of-code/2026/day8/)  | [Code](https://github.com/tginsberg/advent-2026-kotlin/blob/main/src/main/kotlin/com/ginsberg/advent2026/Day08.kt) | [AoC](http://adventofcode.com/2026/day/8)  |
 
 Copyright &copy; 2026 by Todd Ginsberg.
