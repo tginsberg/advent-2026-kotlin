@@ -36,30 +36,30 @@ class Day07(private val input: List<String>) {
         Context().use { ctx ->
             val xs = mutableMapOf<String, ArithExpr<RealSort>>()
             val ys = mutableMapOf<String, ArithExpr<RealSort>>()
-            fun x(name: String) = xs.getOrPut(name) { ctx.mkRealConst("x$name") }
-            fun y(name: String) = ys.getOrPut(name) { ctx.mkRealConst("y$name") }
+            fun String.x() = xs.getOrPut(this) { ctx.mkRealConst("x$this") }
+            fun String.y() = ys.getOrPut(this) { ctx.mkRealConst("y$this") }
 
             ctx.mkSolver().apply {
                 input.forEach { line ->
                     val words = line.split(" ")
                     when {
                         "between" in line -> {
-                            add(ctx.mkEq(ctx.mkMul(ctx.mkReal(2), x(words[0])), ctx.mkAdd(x(words[3]), x(words[5]))))
-                            add(ctx.mkEq(ctx.mkMul(ctx.mkReal(2), y(words[0])), ctx.mkAdd(y(words[3]), y(words[5]))))
+                            add(ctx.mkEq(ctx.mkMul(ctx.mkReal(2), words[0].x()), ctx.mkAdd(words[3].x(), words[5].x())))
+                            add(ctx.mkEq(ctx.mkMul(ctx.mkReal(2), words[0].y()), ctx.mkAdd(words[3].y(), words[5].y())))
                         }
                         "at" in line -> {
-                            add(ctx.mkEq(x(words[0]), ctx.mkReal(words[3].substringBefore(","))))
-                            add(ctx.mkEq(y(words[0]), ctx.mkReal(words[3].substringAfter(","))))
+                            add(ctx.mkEq(words[0].x(), ctx.mkReal(words[3].substringBefore(","))))
+                            add(ctx.mkEq(words[0].y(), ctx.mkReal(words[3].substringAfter(","))))
                         }
                         else -> {
-                            add(ctx.mkEq(x(words[0]), ctx.mkAdd(x(words[4]), ctx.mkReal(words[2].substringBefore(",")))))
-                            add(ctx.mkEq(y(words[0]), ctx.mkAdd(y(words[4]), ctx.mkReal(words[2].substringAfter(",")))))
+                            add(ctx.mkEq(words[0].x(), ctx.mkAdd(words[4].x(), ctx.mkReal(words[2].substringBefore(",")))))
+                            add(ctx.mkEq(words[0].y(), ctx.mkAdd(words[4].y(), ctx.mkReal(words[2].substringAfter(",")))))
                         }
                     }
                 }
                 check()
             }.model.run {
-                "${eval(x(target), true)},${eval(y(target), true)}"
+                "${eval(target.x(), true)},${eval(target.y(), true)}"
             }
         }
 }
